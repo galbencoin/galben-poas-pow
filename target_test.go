@@ -1,3 +1,5 @@
+// Fixed vectors of the logarithm and the target.
+
 package pow
 
 import (

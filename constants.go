@@ -1,5 +1,7 @@
 package pow
 
+// Proof-of-work parameters and fixed-point precision. Except for the two
+// values also present in Parameters, they are the same on every network.
 const (
 	// Base difficulty for functional testing. Calibrate before launch.
 	BaseDifficulty = 1_000
