@@ -28,10 +28,9 @@ All calculations use exact integers and ratios. The logarithm has 64 fractional 
 
 | Constant | Default | Meaning |
 | --- | ---: | --- |
-| `BaseDifficulty` | 1,000 | Functional testing value. Calibrate it before a production launch. |
 | `DifficultyGrowthInterval` | 105,120 | Height at which the initial difficulty doubles |
 
-`Parameters` carries both values for one network. `BaseDifficulty` must be greater than 1 and `DifficultyGrowthInterval` must be positive.
+`Parameters` carries the base difficulty and the growth interval of one network. `BaseDifficulty` must be greater than 1 and `DifficultyGrowthInterval` must be positive.
 
 | Method or function | Purpose |
 | --- | --- |
